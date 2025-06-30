@@ -252,6 +252,6 @@ Receive structured metadata, key moment highlights, and contextual insights
 Export the results to your editing tools or systems via API
 
 Get Started with Memories AI
-Whether you're a creative team, an enterprise organization, or a developer building the next generation of video products, Memories AI helps you unlock the full potential of your video content.
+Whether you're a creative team, an enterprise organization, or a developer building the next generation of video products, [Memories AI](https://memories.ai/) helps you unlock the full potential of your video content.
 
 Request a demo, explore our platform, or integrate directly with our API today.
